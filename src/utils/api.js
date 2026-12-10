@@ -138,7 +138,7 @@ async function triggerAutoSync() {
  */
 export async function fetchStatic(path) {
   try {
-    // Public files live under the build's base path (for example /Proof-Assistant/).
+    // Public files live under the build's base path (for example /proof-assistant/).
     const response = await fetch(import.meta.env.BASE_URL + path.replace(/^\//, ''));
 
     if (!response.ok) {

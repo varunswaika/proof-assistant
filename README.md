@@ -1,4 +1,4 @@
-# Proof-Assistant
+# proof-assistant
 
 A web app for practising proofs in set theory, Boolean algebra and propositional logic: pick a law, write the next line, and it checks the step.
 
@@ -6,7 +6,7 @@ A web app for practising proofs in set theory, Boolean algebra and propositional
 
 ## Try it
 
-[varunswaika.github.io/Proof-Assistant](https://varunswaika.github.io/Proof-Assistant/). The demo has no back end, so logging in does not work there.
+[varunswaika.github.io/proof-assistant](https://varunswaika.github.io/proof-assistant/). The demo has no back end, so logging in does not work there.
 
 ## Build and test
 
