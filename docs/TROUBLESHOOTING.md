@@ -1,4 +1,4 @@
-# Troubleshooting Guide - UNSW Proof Assistant
+# Troubleshooting Guide - Proof Assistant
 
 **Version**: 6.0
 **Last Updated**: 2025-11-24
@@ -24,12 +24,12 @@ Common issues and their solutions.
 
 ### Python Dependencies Won't Install
 
-**Problem**: `pip install -r requirements.txt` fails
+**Problem**: `pip install -r backend/requirements.txt` fails
 
 **Solutions**:
 
 ```bash
-# Ensure Python 3.8+
+# Ensure Python 3.12
 python3 --version
 
 # Upgrade pip
@@ -51,13 +51,13 @@ pip install -r backend/requirements.txt
 **Solution**:
 
 ```bash
-# Install Node 18.x
-curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+# Install Node 24.x
+curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
 sudo apt-get install -y nodejs
 
 # Verify versions
-node --version  # Should be v18.x or higher
-npm --version   # Should be 8.x or higher
+node --version  # Should be v24.x
+npm --version   # Should be 10.x or higher
 
 # Clear cache and reinstall
 rm -rf node_modules package-lock.json

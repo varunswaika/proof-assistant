@@ -1,6 +1,6 @@
 # Proof Assistant Setup Guide
 
-A comprehensive setup and administration system for the UNSW Proof Assistant.
+Setup and administration for Proof Assistant: the admin password, accounts, email, problems and laws.
 
 ## Admin System
 
@@ -254,14 +254,13 @@ public/
 ### 1. Install Dependencies
 
 ```bash
-cd backend
-pip install -r requirements.txt
+pip install -r backend/requirements.txt
 ```
 
 ### 2. Start Backend
 
 ```bash
-python -m backend.app
+python3 -m backend.app
 ```
 
 Note the admin password displayed on startup.
@@ -317,4 +316,4 @@ Full API documentation available at runtime when server is running.
 
 ---
 
-**Built for UNSW by the Proof Assistant Team**
+**Built by Varun Agarwal**

@@ -1,4 +1,4 @@
-# API Reference - UNSW Proof Assistant
+# API Reference - Proof Assistant
 
 **Version**: 6.0
 **Base URL**: `http://localhost:40000/api`

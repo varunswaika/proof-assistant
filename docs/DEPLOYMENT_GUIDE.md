@@ -1,9 +1,9 @@
-# Deployment Guide - UNSW Proof Assistant
+# Deployment Guide - Proof Assistant
 
 **Version**: 6.0
 **Last Updated**: 2025-11-24
 
-Complete guide for deploying the UNSW Proof Assistant to production.
+Guide for deploying Proof Assistant to a server.
 
 ---
 
@@ -27,10 +27,10 @@ Complete guide for deploying the UNSW Proof Assistant to production.
 
 ### System Requirements
 
-- **OS**: Ubuntu 20.04+ / Debian 11+ (or compatible)
-- **Python**: 3.8 or higher
-- **Node.js**: 16.x or higher
-- **npm**: 8.x or higher
+- **OS**: Ubuntu 24.04+ (or compatible)
+- **Python**: 3.12
+- **Node.js**: 24.x
+- **npm**: 10.x or higher
 - **Memory**: 2GB RAM minimum
 - **Storage**: 10GB minimum
 
@@ -44,7 +44,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt install python3 python3-pip python3-venv -y
 
 # Install Node.js and npm
-curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_24.x | sudo -E bash -
 sudo apt install -y nodejs
 
 # Install Nginx
@@ -70,17 +70,15 @@ sudo chown -R $USER:$USER .
 ### 2. Setup Backend
 
 ```bash
-cd backend
-
 # Create virtual environment
-python3 -m venv venv
-source venv/bin/activate
+python3 -m venv backend/venv
+source backend/venv/bin/activate
 
 # Install dependencies
-pip install -r requirements.txt
+pip install -r backend/requirements.txt
 
 # Copy environment template
-cp ../.env.example .env
+cp .env.example .env
 
 # Edit .env with your settings
 nano .env
@@ -89,8 +87,6 @@ nano .env
 ### 3. Setup Frontend
 
 ```bash
-cd ..  # Back to root
-
 # Install dependencies
 npm install
 
@@ -360,7 +356,7 @@ Create production service for auto-start and management.
 
 ```ini
 [Unit]
-Description=UNSW Proof Assistant Backend
+Description=Proof Assistant Backend
 After=network.target
 
 [Service]

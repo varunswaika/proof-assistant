@@ -1,4 +1,4 @@
-# UNSW Proof Assistant - Complete Application Documentation
+# Proof Assistant - Application Documentation
 
 > **Version**: Accurate and verified against actual codebase
 > **Last Updated**: 2025-11-10
@@ -22,7 +22,7 @@
 
 ### What is This Application?
 
-The **UNSW Proof Assistant** is an educational mathematical proof construction platform designed for teaching formal logic and proof techniques at UNSW (University of New South Wales). Built specifically for COMP9020 Foundations of Computer Science, it enables students to construct step-by-step mathematical proofs in different formal systems by applying logical laws and rules.
+The **Proof Assistant** is a web app for practising proofs in set theory, Boolean algebra and propositional logic. Used with a COMP9020 tutorial class at UNSW, it lets students construct step-by-step mathematical proofs in different formal systems by applying logical laws and rules.
 
 ### Domain
 Educational Technology / Mathematics / Computer Science Education
@@ -481,7 +481,7 @@ V6/
 - **Purpose**: Admin password management
 - **Key Features**:
   - Auto-generate admin password on first run (12 characters)
-  - Store in `backend/.env` file as `ADMIN_PASSWORD=...`
+  - Store in the root `.env` file as `ADMIN_PASSWORD=...`
   - Display on server startup in ASCII banner
   - Verification against stored password
   - Can be manually changed by editing .env file
@@ -1160,7 +1160,7 @@ X-Admin-Password: <admin_password>
 **Response** (200):
 ```json
 {
-  "title": "UNSW Proof Assistant",
+  "title": "COMP9020 Foundations of Computer Science",
   "primaryColor": "#3498db",
   ...
 }
@@ -2341,7 +2341,7 @@ Dashboard.vue component renders
 
 ## Conclusion
 
-The **UNSW Proof Assistant** is a sophisticated educational platform that demonstrates excellent software engineering practices:
+The **Proof Assistant** is an educational proof platform with these parts:
 
 ### Strengths
 1. **Robust Architecture**: Clean separation between frontend/backend
@@ -2437,7 +2437,7 @@ Proof steps only store:
 Position and direction are used during validation but not persisted to database.
 
 ### Environment Variables (.env file)
-Located at `backend/.env`:
+Located at `.env` in the project root (SMTP settings are saved to `backend/.env`):
 - `ADMIN_PASSWORD`: Auto-generated admin password (12 chars)
 - `SMTP_SERVER`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`: Email config
 - `DATABASE_PATH`: SQLite database location (optional)
@@ -2452,4 +2452,4 @@ Located at `backend/.env`:
 
 **Created**: 2025-11-10
 **Version**: 6.0
-**Maintainer**: UNSW Comp Sci Department
+**Maintainer**: Varun Agarwal

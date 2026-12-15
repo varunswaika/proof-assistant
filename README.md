@@ -13,7 +13,7 @@ A web app for practising proofs in set theory, Boolean algebra and propositional
 You need Node 24 and Python 3.12.
 
 ```sh
-make check   # clean install, build, tests, back-end compile (what CI runs)
+make check   # clean install, build, tests, back-end compile (run first; also what CI runs)
 make test    # the proof engine tests
 make dev     # the front end at http://localhost:3000
 ```
